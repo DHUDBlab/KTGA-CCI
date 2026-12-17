@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+/out/
+/data/*
+!/data/merfish/
+!/data/seqfish/
+!/data/seqscope/
+!/data/breast/
+/data/*/*
+!/data/merfish/merfish_dataframe.csv
+!/data/seqfish/seqfish_dataframe.csv
+!/data/seqscope/seqscope_dataframe.csv
+!/data/breast/CID4535_dataframe.csv
