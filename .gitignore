@@ -10,4 +10,4 @@ __pycache__/
 !/data/merfish/merfish_dataframe.csv
 !/data/seqfish/seqfish_dataframe.csv
 !/data/seqscope/seqscope_dataframe.csv
-!/data/breast/CID4535_dataframe.csv
+!/data/breast/breast_dataframe.csv
